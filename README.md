@@ -1,5 +1,5 @@
 # CodeQuest Sample Event Page
 
-Name: Your Name  
-Registration or Roll Number: Your Registration or Roll Number  
+Name: Aman Kumar 
+Registration :  261810700037 
 About: A sample event page built with HTML and CSS.
