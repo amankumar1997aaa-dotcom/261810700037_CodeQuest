@@ -2,4 +2,4 @@
 
 Name: Aman Kumar 
 Registration :  261810700037 
-About: A sample event page built with HTML and CSS.
+About: A simple event page built with HTML and CSS. the first Web Development Assignment
