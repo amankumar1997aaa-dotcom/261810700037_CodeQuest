@@ -1,79 +1,152 @@
+/* ---------- Text, colours and units ---------- */
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.6;
+  margin: 0;
+  background-color: #f6f1fb;
+  color: #222;
 }
 
+/* hex colour */
 #main-header {
-  padding: 25px;
-  background-color: #234567;
-  color: white;
+  background-color: #4a2c7a;
+  color: #ffffff;
   text-align: center;
+  padding: 2rem 1rem;
 }
 
 h1 {
   font-size: 2.5rem;
   text-transform: uppercase;
+  margin: 0;
 }
 
-main {
-  width: 80%;
-  margin: 30px auto 50px;
-}
-
-section {
-  margin: 50px 0;
-}
-
+/* rgb() colour */
 h2 {
-  color: rgb(28, 82, 120);
   text-align: center;
   text-decoration: underline;
+  color: rgb(74, 44, 122);
 }
 
+/* hsl() colour */
 h3 {
-  color: hsl(160, 65%, 30%);
+  color: hsl(270, 50%, 45%);
+  margin-top: 0;
 }
 
+/* main content width in % */
+main {
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* ---------- Box model ---------- */
 .event-card {
-  border: 2px solid black;
-  border-radius: 8px;
+  border: 2px solid #4a2c7a;
+  border-radius: 10px;
   padding: 20px;
   margin: 15px;
+  background-color: #ffffff;
 }
 
-ul {
-  padding: 0;
+/* ---------- Contact list ---------- */
+.contact-list {
   list-style: none;
+  padding: 0;
 }
 
-li {
-  border-left: 3px solid #234567;
-  padding: 8px;
-  margin: 10px 0;
+.contact-list li {
+  border-left: 4px solid #4a2c7a;
+  padding-left: 10px;
+  margin-bottom: 10px;
 }
 
-li i {
+.contact-list i {
   margin-right: 8px;
+  color: #4a2c7a;
+}
+
+/* ---------- Buttons ---------- */
+.button-row {
+  text-align: center;
+  margin: 2rem 0;
 }
 
 button {
-  padding: 0.7em 1em;
+  padding: 0.6em 1.2em;
   border: none;
   border-radius: 8px;
-  background-color: #234567;
-  color: white;
+  background-color: #8e44ad;
+  color: #ffffff;
+  font-size: 1rem;
   cursor: pointer;
-  margin: 5px;
+  margin: 0 0.5em;
 }
 
 button:hover {
-  background-color: #e58b32;
+  background-color: #16a085;
 }
 
+/* ---------- Footer ---------- */
 footer {
-  padding: 15px;
-  background-color: #eeeeee;
+  background-color: #4a2c7a;
+  color: #ffffff;
   text-align: center;
+  padding: 1rem;
+}
+
+/* ---------- Extra styling ---------- */
+#main-header {
+  border-bottom: 5px solid #16a085;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  letter-spacing: 4px;
+}
+
+#main-header p {
+  font-size: 1.2rem;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+main {
+  padding: 1rem 0;
+}
+
+h2 {
+  text-decoration-color: #16a085;
+  text-underline-offset: 6px;
+  margin-top: 2rem;
+}
+
+.event-card {
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(74, 44, 122, 0.3);
+}
+
+.contact-list li {
+  background-color: #ffffff;
+  padding: 8px 10px;
+  border-radius: 0 6px 6px 0;
+}
+
+button {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.25s, transform 0.25s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+button i {
+  margin-right: 6px;
 }
